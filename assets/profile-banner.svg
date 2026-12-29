@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">Kluivertt Araujo — Full Stack Software Engineer</title><desc id="desc">Angular, React, TypeScript, Node.js and NestJS.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#1b3445"/></linearGradient></defs>
+<rect width="1000" height="240" rx="16" fill="url(#bg)"/>
+<g stroke="#86efac" stroke-width="1.3" fill="none" opacity=".20"><path d="M710 18H948V222H710Z"/><path d="M734 42H924V198H734Z"/><path d="M758 66H900V174H758Z"/><path d="M782 90H876V150H782Z"/><path d="M710 18L876 90M948 18L782 90M710 222L876 150M948 222L782 150"/></g>
+<rect x="44" y="38" width="5" height="26" rx="2.5" fill="#5eead4"/>
+<text x="63" y="58" font-size="14" font-weight="600" font-family="Arial, sans-serif" letter-spacing="3" fill="#5eead4">SOFTWARE ENGINEERING</text>
+<text x="44" y="119" font-size="48" font-weight="700" font-family="Arial, sans-serif" fill="#f8fafc">Kluivertt Araujo</text>
+<text x="46" y="151" font-size="23" font-weight="500" font-family="Arial, sans-serif" fill="#cbd5e1">Full Stack Software Engineer</text>
+<path d="M46 177H637" stroke="#546778" stroke-width="1"/>
+<text x="46" y="207" font-size="17" font-family="Arial, sans-serif" fill="#b4f4e7">Angular  ·  React  ·  TypeScript  ·  Node.js  ·  NestJS</text>
+</svg>
