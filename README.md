@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/kluivertt-araujo/">LinkedIn</a> ·
   <a href="https://github.com/kluivertt-araujo?tab=repositories">Projects</a> ·
-  <a href="https://kluivertt-araujo.github.io/MY-PORTFOLIO/">Portfolio</a>
+  <a href="https://my-portfolio-production-0ef2dfe0.up.railway.app/">Portfolio</a>
 </p>
 
 ## About me
@@ -32,7 +32,7 @@ I'm a Full Stack Software Engineer with **5+ years of experience** building scal
 | Project | Overview |
 | :--- | :--- |
 | [**My Finance**](https://github.com/kluivertt-araujo/MY-FINANCE) | Personal finance application |
-| [**My Portfolio**](https://github.com/kluivertt-araujo/MY-PORTFOLIO) | Personal developer portfolio · [Live site](https://kluivertt-araujo.github.io/MY-PORTFOLIO/) |
+| [**My Portfolio**](https://github.com/kluivertt-araujo/my-portfolio) | Personal developer portfolio · [Live site](https://my-portfolio-production-0ef2dfe0.up.railway.app/) |
 | [**Tax Calculator**](https://github.com/kluivertt-araujo/TAX-CALCULATOR) | Tax calculation tool |
 
 ## Education
